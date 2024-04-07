@@ -32,26 +32,16 @@
 
 # Commit
 ## Type
-### feat
-새로운 기능 추가
-### fix
-버그 수정
-### docs
-문서 작성
-### style
-코드 내용 변경 없이 스타일 변경
-### refactor
-코드 리팩토링
-### test
-테스트 코드, 리팩토링 테스트 코드 추가
-### chore
-빌드 업무 수정, 패키지 매니저 수정 등 제품 코드와 무관한 코드(.gitignore, build.gradle 등) 수정
-### comment
-주석을 추가 및 변경
-### remove
-파일, 폴더 삭제
-### rename
-파일명, 폴더명 수정
+- feat: 새로운 기능 추가
+- fix: 버그 수정
+- docs: 문서 작성
+- style: 코드 내용 변경 없이 스타일 변경
+- refactor: 코드 리팩토링
+- test: 테스트 코드, 리팩토링 테스트 코드 추가
+- chore: 빌드 업무 수정, 패키지 매니저 수정 등 제품 코드와 무관한 코드(.gitignore, build.gradle 등) 수정
+- comment: 주석 추가 및 변경
+- remove: 파일, 폴더 삭제
+- rename: 파일명, 폴더명 수정
 
 
 ## 내용 `<subject>`
