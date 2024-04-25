@@ -17,3 +17,5 @@
 [1주차 활동 보고서 확인하기](https://github.com/CapstoneBase/Yeolmae/wiki/%ED%99%9C%EB%8F%99-%EB%B3%B4%EA%B3%A0%EC%84%9C-1%EC%A3%BC%EC%B0%A8-(%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-5%EC%A3%BC%EC%B0%A8))
 
 [2주차 활동 보고서 확인하기](https://github.com/CapstoneBase/Yeolmae/wiki/%ED%99%9C%EB%8F%99-%EB%B3%B4%EA%B3%A0%EC%84%9C-2%EC%A3%BC%EC%B0%A8-(%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-6%EC%A3%BC%EC%B0%A8))
+
+[3주차 활동 보고서 확인하기](https://github.com/CapstoneBase/Yeolmae/wiki/%ED%99%9C%EB%8F%99-%EB%B3%B4%EA%B3%A0%EC%84%9C-3%EC%A3%BC%EC%B0%A8-(%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-7%EC%A3%BC%EC%B0%A8))
